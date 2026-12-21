@@ -73,5 +73,5 @@
 ---
 
 <p align="center">
-  <sub>Michael Justin Surbano · Bicol University Polangui · Polangui, Albay, Philippines (UTC+8) · <a href="https://github.com/IkkiKobayashi">@IkkiKobayashi</a></sub>
+  <sub>Michael Justin Surbano · Bicol University Polangui · Albay, Philippines (UTC+8) · <a href="https://github.com/IkkiKobayashi">@IkkiKobayashi</a></sub>
 </p>
