@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Michael Justin Surbano (@IkkiKobayashi) — Profile Preview</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Bitter:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      :root {
+        --page-bg: #f8f7f4;
+        --shell-bg: #ffffff;
+        --ink: #18222d;
+        --muted: #52606d;
+        --line: #dcd8ce;
+        --accent: #1d4e89;
+        --accent-soft: #e8f0fa;
+      }
+
+      html[data-theme='dark'] {
+        --page-bg: #0d1117;
+        --shell-bg: #0d1117;
+        --ink: #e6edf3;
+        --muted: #8b949e;
+        --line: #30363d;
+        --accent: #58a6ff;
+        --accent-soft: #152538;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background-color: var(--page-bg);
+        color: var(--ink);
+        font-family: 'Albert Sans', sans-serif;
+        font-size: 15px;
+        line-height: 1.55;
+        overflow-x: clip;
+        transition: background-color 180ms ease, color 180ms ease;
+      }
+
+      img,
+      svg {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      button {
+        font: inherit;
+        color: inherit;
+      }
+
+      .page-wrap {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 20px 20px 56px;
+      }
+
+      .topbar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding-bottom: 16px;
+        margin-bottom: 20px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .topbar-title {
+        display: flex;
+        align-items: baseline;
+        gap: 10px;
+        min-width: 0;
+      }
+
+      .topbar-title h1 {
+        margin: 0;
+        font-family: 'Bitter', serif;
+        font-size: 20px;
+        font-weight: 700;
+        letter-spacing: -0.01em;
+      }
+
+      .topbar-handle {
+        font-size: 13.5px;
+        font-weight: 600;
+        color: var(--muted);
+        white-space: nowrap;
+      }
+
+      .theme-toggle {
+        min-height: 44px;
+        padding: 0 18px;
+        border-radius: 999px;
+        border: 1px solid var(--line);
+        background: var(--shell-bg);
+        color: var(--ink);
+        font-size: 13.5px;
+        font-weight: 600;
+        white-space: nowrap;
+        cursor: pointer;
+        transition: background-color 160ms ease, border-color 160ms ease, transform 140ms ease;
+      }
+
+      .theme-toggle:hover {
+        border-color: var(--accent);
+        background: var(--accent-soft);
+      }
+
+      .theme-toggle:active {
+        transform: scale(0.98);
+      }
+
+      .readme-shell {
+        max-width: 896px;
+        margin: 0 auto;
+        padding: 24px;
+        border-radius: 16px;
+        border: 1px solid var(--line);
+        background: var(--shell-bg);
+      }
+
+      .stack {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .section-heading {
+        margin: 12px 0 2px;
+        padding-bottom: 6px;
+        border-bottom: 1px solid var(--line);
+        font-family: 'Bitter', serif;
+        font-size: 19px;
+        font-weight: 700;
+        color: var(--ink);
+      }
+
+      .project-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .project-link {
+        display: block;
+        border-radius: 16px;
+        text-decoration: none;
+        transition: transform 180ms ease;
+      }
+
+      .project-link:hover {
+        transform: translateY(-2px);
+      }
+
+      .coursework {
+        margin-top: 8px;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 12px 16px;
+      }
+
+      .coursework summary {
+        min-height: 36px;
+        display: flex;
+        align-items: center;
+        cursor: pointer;
+        font-weight: 700;
+        font-size: 14.5px;
+        border-radius: 8px;
+      }
+
+      .coursework summary:focus {
+        outline: none;
+      }
+
+      .coursework summary:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 4px;
+      }
+
+      .group-section {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .coursework-table-wrap {
+        overflow-x: auto;
+        margin-top: 10px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 13.5px;
+      }
+
+      th,
+      td {
+        text-align: left;
+        padding: 9px 10px;
+        border-top: 1px solid var(--line);
+      }
+
+      th {
+        color: var(--muted);
+        font-weight: 600;
+        border-top: none;
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .footer-note {
+        margin: 16px 0 0;
+        padding-top: 16px;
+        border-top: 1px solid var(--line);
+        text-align: center;
+        font-size: 12.5px;
+        color: var(--muted);
+      }
+
+      @media (max-width: 760px) {
+        .page-wrap {
+          padding: 14px 12px 44px;
+        }
+
+        .readme-shell {
+          padding: 14px;
+        }
+
+        .project-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page-wrap">
+      <header class="topbar">
+        <div class="topbar-title">
+          <h1>IkkiKobayashi</h1>
+          <span class="topbar-handle">Local README preview</span>
+        </div>
+        <button type="button" id="themeBtn" class="theme-toggle" aria-pressed="false">
+          Switch to dark theme
+        </button>
+      </header>
+
+      <main class="readme-shell">
+        <div class="stack">
+          <section class="group-section" aria-label="Profile overview">
+            <img
+              data-asset="hero"
+              src="./assets/hero-light.svg"
+              alt="Michael Justin Surbano — Aspiring IT professional and 4th year student at Bicol University Polangui"
+              width="900"
+              height="310"
+            />
+
+            <img
+              data-asset="status"
+              src="./assets/status-light.svg"
+              alt="Current standing: 4th year student at Bicol University Polangui, actively building individual projects"
+              width="900"
+              height="164"
+            />
+          </section>
+
+          <section class="group-section" aria-labelledby="projects-heading">
+            <h2 id="projects-heading" class="section-heading">Individual projects</h2>
+
+            <div class="project-grid">
+              <a
+                class="project-link"
+                href="https://github.com/IkkiKobayashi/focuspulse"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <img
+                  data-asset="project-focuspulse"
+                  src="./assets/project-focuspulse-light.svg"
+                  alt="FocusPulse — Energy-matched AI task breakdown and 8h adjustable timer"
+                  width="440"
+                  height="228"
+                />
+              </a>
+              <a
+                class="project-link"
+                href="https://github.com/IkkiKobayashi/sidenote"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <img
+                  data-asset="project-sidenote"
+                  src="./assets/project-sidenote-light.svg"
+                  alt="SideNote — Document reader with plain-language notes and risk labels"
+                  width="440"
+                  height="228"
+                />
+              </a>
+              <img
+                data-asset="project-snapbrief"
+                src="./assets/project-snapbrief-light.svg"
+                alt="SnapBrief — Local build turning notes into a summary, checklist, and flashcards"
+                width="440"
+                height="228"
+              />
+              <img
+                data-asset="project-next"
+                src="./assets/project-next-light.svg"
+                alt="More individual builds — Planning and prototyping"
+                width="440"
+                height="228"
+              />
+            </div>
+          </section>
+
+          <section class="group-section" aria-labelledby="toolkit-heading">
+            <h2 id="toolkit-heading" class="section-heading">Technical toolkit</h2>
+
+            <img
+              data-asset="stack"
+              src="./assets/stack-light.svg"
+              alt="Technical toolkit covering frontend, backend, data, tooling, and AI APIs"
+              width="900"
+              height="184"
+            />
+          </section>
+
+          <section aria-label="Earlier coursework repositories">
+            <details class="coursework">
+            <summary>Earlier coursework repositories (4 public repos)</summary>
+            <div class="coursework-table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Repository</th>
+                    <th>Primary language</th>
+                    <th>Notes</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <a href="https://github.com/IkkiKobayashi/Surbano_3A_Minimal_API" target="_blank" rel="noreferrer">
+                        Surbano_3A_Minimal_API
+                      </a>
+                    </td>
+                    <td>C#</td>
+                    <td>Minimal API coursework exercise</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <a href="https://github.com/IkkiKobayashi/InventoryManagementSystem" target="_blank" rel="noreferrer">
+                        InventoryManagementSystem
+                      </a>
+                    </td>
+                    <td>C#</td>
+                    <td>Console app demonstrating OOP encapsulation and inheritance</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <a href="https://github.com/IkkiKobayashi/-final-project-M.A.R.I.N." target="_blank" rel="noreferrer">
+                        -final-project-M.A.R.I.N.
+                      </a>
+                    </td>
+                    <td>JavaScript</td>
+                    <td>Earlier final project build</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <a href="https://github.com/IkkiKobayashi/Week5_Bootstrap_Website" target="_blank" rel="noreferrer">
+                        Week5_Bootstrap_Website
+                      </a>
+                    </td>
+                    <td>JavaScript</td>
+                    <td>Responsive Bootstrap web exercise</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </details>
+          </section>
+
+          <p class="footer-note">
+            Michael Justin Surbano · Bicol University Polangui · Polangui, Albay, Philippines (UTC+8) ·
+            <a href="https://github.com/IkkiKobayashi" target="_blank" rel="noreferrer">@IkkiKobayashi</a>
+          </p>
+        </div>
+      </main>
+    </div>
+
+    <script>
+      const root = document.documentElement;
+      const btn = document.getElementById('themeBtn');
+      const imgs = Array.from(document.querySelectorAll('img[data-asset]'));
+
+      function applyTheme(next) {
+        root.dataset.theme = next;
+        btn.setAttribute('aria-pressed', String(next === 'dark'));
+        btn.textContent = next === 'dark' ? 'Switch to light theme' : 'Switch to dark theme';
+        for (const img of imgs) {
+          img.src = `./assets/${img.dataset.asset}-${next}.svg`;
+        }
+      }
+
+      btn.addEventListener('click', () => {
+        applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
+      });
+    </script>
+  </body>
+</html>
