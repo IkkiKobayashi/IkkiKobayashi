@@ -1,0 +1,13 @@
+SIL Open Font License 1.1 — Embedded Font Attribution
+
+Bricolage Grotesque (Weight 700)
+Copyright (c) 2023, Mathieu Triay (https://github.com/ateliertriay/bricolage)
+Licensed under the SIL Open Font License, Version 1.1.
+https://openfontlicense.org
+
+Onest (Weights 500, 700)
+Copyright (c) 2021-2023, Dmitri Voloshin & Andrey Kudryavtsev (https://github.com/simpals/onest)
+Licensed under the SIL Open Font License, Version 1.1.
+https://openfontlicense.org
+
+Inspired by the visual palette and machined bevels of pages-themes/midnight (CC0 1.0).

@@ -1,0 +1,16 @@
+{
+  "publicRepos": 8,
+  "liveApps": 3,
+  "commitsLastYear": 29,
+  "activeRepos": 6,
+  "stars": 1,
+  "languages": [
+    { "name": "JavaScript", "percent": 55.92 },
+    { "name": "TypeScript", "percent": 18.85 },
+    { "name": "HTML", "percent": 11.35 },
+    { "name": "CSS", "percent": 11.28 },
+    { "name": "C#", "percent": 2.45 },
+    { "name": "Others", "percent": 0.15 }
+  ],
+  "updated": "2026-12-23T14:53:05.000Z"
+}

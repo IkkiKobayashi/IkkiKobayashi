@@ -1,0 +1,110 @@
+// Single source of truth for Michael Justin Surbano (@IkkiKobayashi) profile content.
+
+export const profile = {
+  name: 'Michael Justin Surbano',
+  handle: '@IkkiKobayashi',
+  tagline: 'Full-stack & AI-assisted web developer',
+  standing: '4th-year BSIT student at Bicol University Polangui',
+  school: 'Bicol University Polangui',
+  location: 'POLANGUI, ALBAY · UTC+8',
+  locationReadable: 'Polangui, Albay · UTC+8',
+  githubUrl: 'https://github.com/IkkiKobayashi',
+  reposUrl: 'https://github.com/IkkiKobayashi?tab=repositories',
+};
+
+export const bio = [
+  "I'm Michael Justin Surbano, a 4th-year BSIT student at Bicol University Polangui and an aspiring IT professional based in Albay.",
+  "I'm actively building and shipping individual full-stack projects—pairing clean interfaces with practical AI-assisted workflows, reliable fallbacks, and tools made for everyday people.",
+];
+
+export const capabilities = [
+  [
+    'Full-stack web applications',
+    'Responsive frontends paired with Node.js and Express APIs, session auth, and SQLite or NoSQL data.',
+  ],
+  [
+    'AI-assisted workflows',
+    'Energy-matched planning and clause analysis with structured output checks and local fallbacks.',
+  ],
+  [
+    'Document & productivity tools',
+    'Turning dense agreements and busy days into clear risk notes, focus timers, and PDF/TXT exports.',
+  ],
+  [
+    'Local business websites',
+    'Mobile-ready brand sites with real menus, local pricing, and serverless Messenger inquiry bridges.',
+  ],
+];
+
+export const quickLinks = [
+  ['GitHub', '@IkkiKobayashi', 'https://github.com/IkkiKobayashi?tab=repositories'],
+  ['Pace App', 'pace-nu-ruby.vercel.app', 'https://pace-nu-ruby.vercel.app'],
+  ['SideNote', 'sidenote-tau.vercel.app', 'https://sidenote-tau.vercel.app'],
+  ["Surbano's", 'surbanos-eatery.vercel.app', 'https://surbanos-eatery.vercel.app'],
+];
+
+export const projects = [
+  {
+    name: 'pace',
+    specimen: '01',
+    badge: 'LIVE ON VERCEL',
+    badgeTone: 'jade',
+    title: 'Pace',
+    summary:
+      'Match daily tasks to Low, Medium, or High energy, run a Zen timer with a reactive chibi companion, and re-pace blocks with an AI coach.',
+    chips: ['React 19', 'TypeScript', 'Express', 'SQLite', 'AI SDK'],
+    label: 'Open Pace on Vercel',
+    url: 'https://pace-nu-ruby.vercel.app',
+  },
+  {
+    name: 'sidenote',
+    specimen: '02',
+    badge: 'LIVE ON VERCEL',
+    badgeTone: 'jade',
+    title: 'SideNote',
+    summary:
+      'Paste or upload PDF, DOCX, and TXT agreements before signing to see four risk levels, hidden conditions, conflicts, and PDF/TXT reports.',
+    chips: ['Node.js', 'Express', 'Anthropic API', 'unpdf'],
+    label: 'Open SideNote on Vercel',
+    url: 'https://sidenote-tau.vercel.app',
+  },
+  {
+    name: 'surbanos',
+    specimen: '03',
+    badge: 'LIVE ON VERCEL',
+    badgeTone: 'jade',
+    title: "Surbano's Eatery",
+    summary:
+      'Local food site for Polangui and Ligao City with sizzling sisig pricing, bilao size guide, order note copier, and a Meta webhook bridge.',
+    chips: ['HTML/CSS/JS', 'Vercel Functions', 'Meta API'],
+    label: 'Visit live website',
+    url: 'https://surbanos-eatery.vercel.app',
+  },
+  {
+    name: 'marin',
+    specimen: '04',
+    badge: 'TEAM · GITHUB MANAGER',
+    badgeTone: 'coral',
+    title: 'M.A.R.I.N.',
+    summary:
+      'Multi-store stock monitor with low-stock and expiry alerts, branch transfers, and sales charts. Built with my BSIT 2A team.',
+    chips: ['JavaScript', 'Node.js', 'Express', 'MongoDB'],
+    label: 'View repository',
+    url: 'https://github.com/IkkiKobayashi/-final-project-M.A.R.I.N.',
+  },
+];
+
+export const skills = [
+  ['Languages', 'JavaScript', 'TypeScript', 'HTML5', 'CSS3', 'C#', 'SQL'],
+  ['Frontend & UI', 'React', 'Tailwind CSS', 'Bootstrap', 'Vite'],
+  ['Backend & data', 'Node.js', 'Express', 'SQLite', 'MongoDB'],
+  ['AI & APIs', 'Vercel AI SDK', 'Claude', 'Gemini', 'Meta API'],
+  ['Tools & deploy', 'Git', 'GitHub', 'Vercel', 'VS Code', 'npm'],
+];
+
+export const closing = {
+  heading: 'Always learning, always shipping.',
+  body: 'Currently in my 4th year of BSIT at Bicol University Polangui (Polangui, Albay · UTC+8). Open to internships, collaborations, and junior web developer roles.',
+  cta: 'Explore all repositories on GitHub',
+  url: 'https://github.com/IkkiKobayashi?tab=repositories',
+};
