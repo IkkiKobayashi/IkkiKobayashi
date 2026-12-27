@@ -1,34 +1,16 @@
 {
   "publicRepos": 9,
-  "liveApps": 3,
+  "liveApps": 4,
   "commitsLastYear": 31,
   "activeRepos": 7,
   "stars": 0,
   "languages": [
-    {
-      "name": "JavaScript",
-      "percent": 58.37
-    },
-    {
-      "name": "TypeScript",
-      "percent": 16.34
-    },
-    {
-      "name": "HTML",
-      "percent": 11.59
-    },
-    {
-      "name": "CSS",
-      "percent": 11.44
-    },
-    {
-      "name": "C#",
-      "percent": 2.12
-    },
-    {
-      "name": "Others",
-      "percent": 0.14
-    }
+    { "name": "JavaScript", "percent": 58.37 },
+    { "name": "TypeScript", "percent": 16.34 },
+    { "name": "HTML", "percent": 11.59 },
+    { "name": "CSS", "percent": 11.44 },
+    { "name": "C#", "percent": 2.12 },
+    { "name": "Others", "percent": 0.14 }
   ],
-  "updated": "2026-12-26T02:25:56.430Z"
+  "updated": "2026-12-27T02:58:00.000Z"
 }

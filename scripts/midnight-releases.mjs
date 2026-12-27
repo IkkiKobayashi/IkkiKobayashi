@@ -88,6 +88,20 @@ function viewportBay(item, screenUri, still, uid, c) {
     w = 342,
     h = 188;
 
+  if (item.name === 'bulsa') {
+    return (
+      recessedWell(x, y, w, h, 6, c) +
+      viewportFrame(screenUri, x + 16, y + 14, 290, 160, 'bulsa-seven.vercel.app', uid) +
+      g(
+        x + 236,
+        y + 148,
+        rect(0, 0, 90, 22, '#1A1A18', 4, ' stroke="#90A959" stroke-width="1"') +
+          circle(12, 11, 3.2, '#93BD20') +
+          `<text x="21" y="14.5" font-family="Onest,sans-serif" font-size="9" font-weight="700" fill="#F0E7D5">5 PH wallets</text>`,
+      )
+    );
+  }
+
   if (item.name === 'pace') {
     const css = `.${uid}-ring{stroke-dasharray:100;stroke-dashoffset:24;animation:${uid}-sw 6.5s ease-in-out infinite alternate}
       @keyframes ${uid}-sw{from{stroke-dashoffset:80}to{stroke-dashoffset:16}}`;

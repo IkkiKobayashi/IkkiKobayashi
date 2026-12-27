@@ -153,6 +153,7 @@ function emit(relPath, content) {
 }
 
 const screens = {
+  bulsa: loadScreen('bulsa'),
   pace: loadScreen('pace'),
   sidenote: loadScreen('sidenote'),
   surbanos: loadScreen('surbanos'),
@@ -245,8 +246,9 @@ function buildReadme(still) {
       `<p align="center">${fullByKey.get('hero')}</p>`,
       `<p align="center">${fullByKey.get('overview')}</p>`,
       `<p align="center">${navs}</p>`,
-      `<p align="center">${pairByKey.get('pace')}&nbsp;&nbsp;${pairByKey.get('sidenote')}</p>`,
-      `<p align="center">${pairByKey.get('surbanos')}&nbsp;&nbsp;${pairByKey.get('marin')}</p>`,
+      `<p align="center">${pairByKey.get('bulsa')}&nbsp;&nbsp;${pairByKey.get('pace')}</p>`,
+      `<p align="center">${pairByKey.get('sidenote')}&nbsp;&nbsp;${pairByKey.get('surbanos')}</p>`,
+      `<p align="center">${pairByKey.get('marin')}</p>`,
       `<p align="center">${pairByKey.get('activity')}&nbsp;&nbsp;${pairByKey.get('languages')}</p>`,
       `<p align="center">${fullByKey.get('toolkit')}</p>`,
       `<p align="center">${fullByKey.get('footer')}</p>`,

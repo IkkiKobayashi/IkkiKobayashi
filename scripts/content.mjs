@@ -37,7 +37,7 @@ export const capabilities = [
 ];
 
 export const quickLinks = [
-  ['GitHub', '@IkkiKobayashi', 'https://github.com/IkkiKobayashi?tab=repositories'],
+  ['Bulsa', 'bulsa-seven.vercel.app', 'https://bulsa-seven.vercel.app'],
   ['Pace App', 'pace-nu-ruby.vercel.app', 'https://pace-nu-ruby.vercel.app'],
   ['SideNote', 'sidenote-tau.vercel.app', 'https://sidenote-tau.vercel.app'],
   ["Surbano's", 'surbanos-eatery.vercel.app', 'https://surbanos-eatery.vercel.app'],
@@ -45,8 +45,20 @@ export const quickLinks = [
 
 export const projects = [
   {
-    name: 'pace',
+    name: 'bulsa',
     specimen: '01',
+    badge: 'LIVE ON VERCEL',
+    badgeTone: 'jade',
+    title: 'Bulsa',
+    summary:
+      'Adaptive personal expense ledger with Philippine wallet setup, optional budget caps, 1-line quick parser, and a pre-purchase simulator.',
+    chips: ['Node.js', 'SQLite', 'ES Modules', 'Vercel'],
+    label: 'Open Bulsa on Vercel',
+    url: 'https://bulsa-seven.vercel.app',
+  },
+  {
+    name: 'pace',
+    specimen: '02',
     badge: 'LIVE ON VERCEL',
     badgeTone: 'jade',
     title: 'Pace',
@@ -58,7 +70,7 @@ export const projects = [
   },
   {
     name: 'sidenote',
-    specimen: '02',
+    specimen: '03',
     badge: 'LIVE ON VERCEL',
     badgeTone: 'jade',
     title: 'SideNote',
@@ -70,7 +82,7 @@ export const projects = [
   },
   {
     name: 'surbanos',
-    specimen: '03',
+    specimen: '04',
     badge: 'LIVE ON VERCEL',
     badgeTone: 'jade',
     title: "Surbano's Eatery",
@@ -82,7 +94,7 @@ export const projects = [
   },
   {
     name: 'marin',
-    specimen: '04',
+    specimen: '05',
     badge: 'TEAM · GITHUB MANAGER',
     badgeTone: 'coral',
     title: 'M.A.R.I.N.',
