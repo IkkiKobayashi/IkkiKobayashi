@@ -20,7 +20,7 @@ export const bio = [
 export const capabilities = [
   [
     'Full-stack web applications',
-    'Responsive frontends paired with Node.js and Express APIs, session auth, and SQLite or NoSQL data.',
+    'Responsive frontends paired with Node.js/Express APIs, Supabase Auth, PostgreSQL (RLS), SQLite, and MongoDB.',
   ],
   [
     'AI-assisted workflows',
@@ -63,8 +63,8 @@ export const projects = [
     badgeTone: 'jade',
     title: 'Pace',
     summary:
-      'Match daily tasks to Low, Medium, or High energy, run a Zen timer with a reactive chibi companion, and re-pace blocks with an AI coach.',
-    chips: ['React 19', 'TypeScript', 'Express', 'SQLite', 'AI SDK'],
+      'Energy-matched timeboxing app with Supabase Auth, Postgres RLS persistence, Zen timer, reactive companion, and an AI coach.',
+    chips: ['React 19', 'TypeScript', 'Supabase', 'Postgres', 'AI SDK'],
     label: 'Open Pace on Vercel',
     url: 'https://pace-nu-ruby.vercel.app',
   },
@@ -87,7 +87,7 @@ export const projects = [
     badgeTone: 'jade',
     title: "Surbano's Eatery",
     summary:
-      'Local food site for Polangui and Ligao City with sizzling sisig pricing, bilao size guide, order note copier, and a Meta webhook bridge.',
+      'Polangui wall menu board redesign for local stalls with live open hours, tabbed pricing, party bilao size picker, and order copier.',
     chips: ['HTML/CSS/JS', 'Vercel Functions', 'Meta API'],
     label: 'Visit live website',
     url: 'https://surbanos-eatery.vercel.app',
@@ -109,7 +109,7 @@ export const projects = [
 export const skills = [
   ['Languages', 'JavaScript', 'TypeScript', 'HTML5', 'CSS3', 'C#', 'SQL'],
   ['Frontend & UI', 'React', 'Tailwind CSS', 'Bootstrap', 'Vite'],
-  ['Backend & data', 'Node.js', 'Express', 'SQLite', 'MongoDB'],
+  ['Backend & data', 'Node.js', 'Express', 'Supabase', 'PostgreSQL', 'SQLite', 'MongoDB'],
   ['AI & APIs', 'Vercel AI SDK', 'Claude', 'Gemini', 'Meta API'],
   ['Tools & deploy', 'Git', 'GitHub', 'Vercel', 'VS Code', 'npm'],
 ];

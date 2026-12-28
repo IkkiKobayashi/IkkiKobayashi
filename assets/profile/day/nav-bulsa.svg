@@ -26,7 +26,12 @@
       <rect x="0" y="0" width="176" height="6" rx="0" fill="url(#mnav-0-stripe)"/>
       <rect x="0" y="6" width="3" height="50" rx="0" fill="#825800"/>
       <rect x="12" y="16" width="30" height="30" rx="5" fill="#E8E5DD" stroke="#C9C5BA" stroke-width="1"/><line x1="17" y1="46.5" x2="37" y2="46.5" stroke="#FFFFFF" stroke-width="1"/>
-      
+      <svg x="17" y="21" width="20" height="20" viewBox="0 0 24 24">
+    <rect x="3.2" y="6.2" width="17.6" height="12.6" rx="2.8" fill="none" stroke="#4E7A12" stroke-width="1.9"/>
+    <path d="M3.6 9.8h16.8" stroke="#4E7A12" stroke-width="1.5"/>
+    <rect x="14.2" y="12.2" width="6.6" height="4.2" rx="1.2" fill="#E8E5DD" stroke="#4E7A12" stroke-width="1.6"/>
+    <circle cx="16.4" cy="14.3" r="0.9" fill="#4E7A12"/>
+  </svg>
       <text x="50" y="29" font-family='Onest,sans-serif' font-size="12.8" fill="#1D1D1B" font-weight="700" text-anchor="start">Bulsa</text>
       <text x="50" y="44" font-family='Onest,sans-serif' font-size="8.8" fill="#57554F" font-weight="500" text-anchor="start">bulsa-seven.vercel.app</text>
     </g>

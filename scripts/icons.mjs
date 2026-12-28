@@ -60,6 +60,18 @@ const GLYPHS = {
     <path d="M16.8 6.5c-2.6 1.1-5.7 4.2-6.8 8.3l-1.5-.8 1.1 2.9 2.9-1.1-1.1-.8c1-2.5 2.9-5 5.4-6.4l1-2.1z" fill="#C7E6FA"/>
     <path d="M6.4 17.6h11.2" stroke="#6FB4DE" stroke-width="1.4" stroke-linecap="round"/>
   `,
+  Supabase: `
+    <path d="M13.6 2.3L4.4 13.7c-.5.6-.1 1.5.7 1.5h6.1l-.8 6.5c-.1.9 1 1.4 1.6.7l9.2-11.4c.5-.6.1-1.5-.7-1.5h-6.1l.8-6.5c.1-.9-1-1.4-1.6-.7z" fill="#3ECF8E"/>
+    <path d="M13.6 2.3l-.9 7.2h7.8c.8 0 1.2.9.7 1.5L12 22.4l.8-7.2H5.1c-.8 0-1.2-.9-.7-1.5L13.6 2.3z" fill="#1F9D68" fill-opacity="0.32"/>
+  `,
+  PostgreSQL: `
+    <path d="M16.2 4.1c-1.8-.9-3.9-.6-5.2.5-.9-.4-2.1-.6-3.3-.3C5.3 4.9 3.6 6.9 3.8 9.6c.2 2.4 1.3 4.5 2.7 5.7.2 1.2.1 2.4-.2 3.3-.2.7.5 1.3 1.2 1l1.7-.7c.9.4 1.9.6 2.9.5.4 1.2 1.2 2.2 2.4 2.4 1 .2 1.9-.3 2.1-1.2.1-.7-.2-1.4-.7-1.8 1.9-1.2 3.4-3.7 3.8-6.8.5-3.4-.8-6.5-3.5-7.9z" fill="#336791"/>
+    <path d="M11 4.6c1.5-.8 3.6-.8 5.2 0 1.9 1 2.9 3.3 2.5 5.9-.3 2.1-1.3 4-2.7 5-.4.3-.7.8-.6 1.3l-.1.6c-.1.4-.6.6-1 .4-.8-.3-1.2-1.1-1.1-2l.3-2.5" fill="none" stroke="#DCE9F5" stroke-width="1.25" stroke-linecap="round"/>
+    <path d="M9.6 13.7c-.2 1.6.1 3.3.9 4.5M12.6 13.9c-.4 1.5-.9 2.6-1.7 3.6" fill="none" stroke="#DCE9F5" stroke-width="1.2" stroke-linecap="round"/>
+    <circle cx="9.2" cy="9.2" r="1.05" fill="#DCE9F5"/>
+    <circle cx="14.2" cy="9.2" r="1.05" fill="#DCE9F5"/>
+    <path d="M8.1 13.8c-1.1.4-2.2.3-3-.2" fill="none" stroke="#DCE9F5" stroke-width="1.2" stroke-linecap="round"/>
+  `,
   MongoDB: `
     <path d="M12 2.4c-1.4 2.4-4.7 5.8-4.7 10.6 0 3.7 2.2 6.6 4.1 7.9l.6 1.5.6-1.5c1.9-1.3 4.1-4.2 4.1-7.9 0-4.8-3.3-8.2-4.7-10.6z" fill="#439945"/>
     <path d="M12 4v17.4" stroke="#B7E4B7" stroke-width="1.2"/>
@@ -96,6 +108,12 @@ const GLYPHS = {
   npm: `
     <rect x="2.5" y="6.5" width="19" height="11" rx="1.8" fill="#CB3837"/>
     <path d="M5.5 9.5h3v5h-1v-4h-1v4h-1v-5zm4 0h3v4h-1.5v1.5H9.5V9.5zm1.5 1v2h.5v-2H11zm2.5-1h5v5h-1v-4h-1v4h-1v-4h-1v4h-1v-5z" fill="#FFFFFF"/>
+  `,
+  Bulsa: `
+    <rect x="3.2" y="6.2" width="17.6" height="12.6" rx="2.8" fill="none" stroke="__ACCENT__" stroke-width="1.9"/>
+    <path d="M3.6 9.8h16.8" stroke="__ACCENT__" stroke-width="1.5"/>
+    <rect x="14.2" y="12.2" width="6.6" height="4.2" rx="1.2" fill="__BG__" stroke="__ACCENT__" stroke-width="1.6"/>
+    <circle cx="16.4" cy="14.3" r="0.9" fill="__ACCENT__"/>
   `,
   'Pace App': `
     <circle cx="12" cy="12" r="8.2" fill="none" stroke="__ACCENT__" stroke-width="2.1"/>

@@ -234,9 +234,10 @@ export function toolkit({ c, theme, mobile, skills, text }) {
     return [art, h];
   }
 
-  // Desktop: 5-Bay Midnight Equipment Rack (752 x 362)
+  // Desktop: 5-Bay Midnight Equipment Rack (752 x 394)
   const w = 752;
-  const h = 362;
+  const h = 394;
+  const totalTools = skills.reduce((sum, [, ...items]) => sum + items.length, 0);
   const [s0, s1, s2, s3, s4] = skills;
   const art = `
     ${midnightDefs(uid, c, isDay)}
@@ -245,12 +246,12 @@ export function toolkit({ c, theme, mobile, skills, text }) {
       ${toolbarChrome(w, 42, uid, c)}
       ${text(18, 25, '»', 13, c.accent, 'Onest,sans-serif', 700)}
       ${text(32, 25, 'TECHNICAL TOOLKIT', 10.8, c.ink, 'Onest,sans-serif', 700, 'start', 'letter-spacing="0.08em"')}
-      ${text(w - 18, 25, '5 BAYS · 23 TOOLS', 9.8, c.muted, 'Onest,sans-serif', 700, 'end', 'letter-spacing="0.06em"')}
+      ${text(w - 18, 25, `${skills.length} BAYS · ${totalTools} TOOLS`, 9.8, c.muted, 'Onest,sans-serif', 700, 'end', 'letter-spacing="0.06em"')}
       ${renderBay(20, 62, 396, 134, s0[0], s0.slice(1), c, text)}
       ${renderBay(428, 62, 304, 134, s1[0], s1.slice(1), c, text)}
-      ${renderBay(20, 208, 228, 134, s2[0], s2.slice(1), c, text)}
-      ${renderBay(260, 208, 232, 134, s3[0], s3.slice(1), c, text)}
-      ${renderBay(504, 208, 228, 134, s4[0], s4.slice(1), c, text)}
+      ${renderBay(20, 208, 228, 166, s2[0], s2.slice(1), c, text)}
+      ${renderBay(260, 208, 232, 166, s3[0], s3.slice(1), c, text)}
+      ${renderBay(504, 208, 228, 166, s4[0], s4.slice(1), c, text)}
     </g>
     ${rect(0.5, 0.5, w - 1, h - 1, 'none', 10, ` stroke="${c.line}" stroke-width="1"`)}
   `;
