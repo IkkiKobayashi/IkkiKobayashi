@@ -72,10 +72,10 @@ export function greenButton(x, y, w, h, label, uid, c, text, fontSize = 13.5) {
 
 function releaseConsole(x, y, w, h, c, isDay, still, uid, text) {
   const rows = [
-    ['pace', 'React · TS · AI SDK', 'READY', isDay ? '#4E7A12' : '#90A959'],
+    ['bulsa', 'Node · SQLite · ₱', 'READY', isDay ? '#4E7A12' : '#90A959'],
+    ['pace', 'React · Supabase · AI', 'READY', isDay ? '#4E7A12' : '#90A959'],
     ['sidenote', 'Node · Claude · PDF', 'READY', isDay ? '#4E7A12' : '#90A959'],
-    ['surbanos', 'Web · Meta API', 'READY', isDay ? '#4E7A12' : '#90A959'],
-    ['marin', 'Express · MongoDB', 'REPO', isDay ? '#8F6200' : '#F4BF75'],
+    ['surbanos', 'Web · Wall Menu', 'READY', isDay ? '#4E7A12' : '#90A959'],
   ];
   const step = w < 300 ? 29 : 25;
   const headerH = 26;
@@ -107,7 +107,7 @@ function releaseConsole(x, y, w, h, c, isDay, still, uid, text) {
     text(x + w - 12, y + 17, 'ACTIVE RELEASES', 9.2, c.muted, 'Onest,sans-serif', 700, 'end', 'letter-spacing="0.08em"') +
     lines +
     etchedHr(x + 12, x + w - 12, promptY - 14, c) +
-    text(x + 12, promptY, '$ status --branch main · 3 live', 10.6, c.text, 'Onest,sans-serif', 500) +
+    text(x + 12, promptY, '$ status --branch main · 4 live', 10.6, c.text, 'Onest,sans-serif', 500) +
     rect(x + 186, promptY - 9, 6, 11, c.accent, 1, ` class="${uid}-cur"`)
   );
 }
@@ -130,7 +130,7 @@ export function hero({ c, theme, still, mobile, profile, text }) {
         text(165, 27, profile.location, 10.6, c.text, 'Onest,sans-serif', 700, 'start', 'letter-spacing="0.07em"') +
         recessedWell(w - 178, 10, 162, 26, 4, c) +
         circle(w - 163, 23, 3.6, '#93BD20', ` class="${uid}-led"`) +
-        text(w - 153, 27, '3 LIVE DEPLOYMENTS', 9.6, c.ink, 'Onest,sans-serif', 700, 'start', 'letter-spacing="0.06em"'));
+        text(w - 153, 27, '4 LIVE DEPLOYMENTS', 9.6, c.ink, 'Onest,sans-serif', 700, 'start', 'letter-spacing="0.06em"'));
 
   const body = mobile
     ? `
